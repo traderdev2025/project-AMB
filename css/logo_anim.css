@@ -1,0 +1,32 @@
+/* Use this to test the animation if needed, or just apply directly */
+@keyframes logoGlow {
+    0% {
+        filter: drop-shadow(0 0 2px rgba(212, 175, 55, 0.3));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.8));
+    }
+
+    100% {
+        filter: drop-shadow(0 0 2px rgba(212, 175, 55, 0.3));
+    }
+}
+
+.logo-img {
+    height: 50px;
+    /* Adjust height as needed */
+    width: auto;
+    animation: logoGlow 3s infinite ease-in-out;
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+/* Hide old text/icon */
+.logo-icon,
+.logo-text {
+    display: none;
+}

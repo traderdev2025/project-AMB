@@ -1,0 +1,283 @@
+{
+  "translations": {
+    "ar": {
+      "nav-home": "الرئيسية",
+      "nav-about": "من نحن",
+      "nav-services": "خدماتنا",
+      "nav-portfolio": "أعمالنا",
+      "nav-testimonials": "آراء العملاء",
+      "nav-contact": "تواصل معنا",
+      "nav-supervisors": "الإدارة",
+      "nav-approvals": "الاعتمادات",
+      "nav-why": "لماذا نحن",
+      "hero-btn": "اطلب عرض سعر",
+      "hero-btn-2": "خدماتنا",
+      "hero_title": "نحوّل مساحتك لتحفة فنية <br> بأحدث تقنيات الدهانات والتشطيبات",
+      "hero_subtitle": "دقة في التنفيذ، جودة في المواد، ولمسة فنية تجعل منزلك ينبض بالحياة.",
+      "request_preview": "اطلب معاينة مجانية",
+      "whatsapp_contact": "<i class='fab fa-whatsapp'></i> تواصل عبر واتساب",
+      "get_quote": "اطلب عرض سعر",
+      "about_us": "من نحن",
+      "about_title": "نحن نصنع الجمال في كل زاوية",
+      "about_desc": "مؤسسة رائدة في مجال الدهانات والتشطيبات والديكورات الداخلية والخارجية. نتميز بفريق عمل محترف يستخدم أحدث التقنيات وأجود الخامات لضمان نتائج مبهرة تدوم طويلاً.",
+      "our_services": "خدماتنا",
+      "services_intro": "نقدم حلولاً متكاملة لتجميل منزلك أو مشروعك التجاري",
+      "service_1": "دهانات داخلية",
+      "service_1_desc": "أحدث صيحات الألوان والتقنيات للجدران والأسقف بلمسات عصرية.",
+      "service_2": "دهانات خارجية",
+      "service_2_desc": "دهانات مقاومة للعوامل الجوية تمنح واجهة منزلك مظهراً فخماً.",
+      "service_3": "ديكورات حوائط",
+      "service_3_desc": "بديل الرخام، بديل الخشب، والفوم ستيل لتصاميم لا مثيل لها.",
+      "service_4": "ورق حائط",
+      "service_4_desc": "تركيب ورق حائط ثلاثي الأبعاد وتصميمات كلاسيكية ومودرن.",
+      "service_5": "دهانات أخشاب",
+      "service_5_desc": "تجديد الأبواب والأثاث بدهانات الايبوكسي والاستر.",
+      "service_6": "ترميم وصيانة",
+      "service_6_desc": "معالجة الشروخ والرطوبة وتجديد الدهانات القديمة بالكامل.",
+      "order_service": "اطلب الخدمة <i class='fas fa-arrow-left'></i>",
+      "our_work": "معرض أعمالنا",
+      "work_intro": "شاهد لمساتنا الفنية في مشاريع سابقة",
+      "all": "الكل",
+      "apartments": "شقق",
+      "villas": "فيلات",
+      "shops": "محلات",
+      "before_after": "قبل / بعد",
+      "clients_opinions": "آراء عملائنا",
+      "ready_to_transform": "جاهزون لتحويل مساحتك إلى عمل فني راقٍ",
+      "consult_free": "لا تتردد في طلب استشارتك المجانية اليوم",
+      "request_quote": "طلب عرض سعر",
+      "fill_form": "املأ النموذج أدناه وسيتم التواصل معك في أقرب وقت",
+      "full_name": "الاسم بالكامل",
+      "phone": "رقم الهاتف",
+      "place_type": "نوع المكان",
+      "area_size": "المساحة التقريبية (م²)",
+      "service_type": "نوع الخدمة المطلوبة",
+      "notes": "ملاحظات إضافية",
+      "upload_images": "إرفاق صور (اختياري)",
+      "send_request": "إرسال الطلب",
+      "company_name": "مؤسسة ABM للدهانات والتشطيبات",
+      "footer-about": "شريكك الموثوق لأعمال الدهانات والتشطيبات الحديثة في دبي. نحوّل الرؤية إلى واقع بأعلى معايير الجودة.",
+      "quick_links": "روابط سريعة",
+      "contact": "تواصل معنا",
+      "address": "دبي، الإمارات العربية المتحدة",
+      "work_hours": "السبت - الخميس: 8ص - 10م",
+      "rights_reserved": "© 2026 جميع الحقوق محفوظة لمؤسسة ABM للدهانات والتشطيبات. دبي - الإمارات",
+      "video-gallery-title": "فيديوهات من واقع العمل",
+      "video-gallery-desc": "شاهد خطوات التنفيذ والجودة التي نلتزم بها في مشاريعنا"
+    },
+    "en": {
+      "nav-home": "Home",
+      "nav-about": "About Us",
+      "nav-services": "Services",
+      "nav-portfolio": "Portfolio",
+      "nav-testimonials": "Testimonials",
+      "nav-contact": "Contact Us",
+      "nav-supervisors": "Management",
+      "nav-approvals": "Approvals",
+      "nav-why": "Why Us",
+      "hero-btn": "Get a Quote",
+      "hero-btn-2": "Our Services",
+      "hero_title": "Transform your space into a masterpiece <br> with the latest painting & finishing techniques",
+      "hero_subtitle": "Precision in execution, quality in materials, and an artistic touch that brings your home to life.",
+      "request_preview": "Request Free Inspection",
+      "whatsapp_contact": "<i class='fab fa-whatsapp'></i> Contact via WhatsApp",
+      "get_quote": "Get a Quote",
+      "about_us": "About Us",
+      "about_title": "We create beauty in every corner",
+      "about_desc": "A leading establishment in interior and exterior painting, finishing, and decorations. Our professional team uses the latest techniques and finest materials to deliver stunning, long-lasting results.",
+      "our_services": "Our Services",
+      "services_intro": "Integrated solutions to beautify your home or commercial project.",
+      "service_1": "Interior Painting",
+      "service_1_desc": "Latest color trends and techniques for walls and ceilings with a modern touch.",
+      "service_2": "Exterior Painting",
+      "service_2_desc": "Weather-resistant paints that give your facade a luxurious appearance.",
+      "service_3": "Wall Decorations",
+      "service_3_desc": "Marble alternatives, wood alternatives, and foam steel for unmatched designs.",
+      "service_4": "Wallpaper",
+      "service_4_desc": "3D wallpaper installation in classic and modern designs.",
+      "service_5": "Wood Painting",
+      "service_5_desc": "Refresh doors and furniture with epoxy and ester paints.",
+      "service_6": "Restoration & Maintenance",
+      "service_6_desc": "Treating cracks, moisture, and fully refreshing old paint.",
+      "order_service": "Order Service <i class='fas fa-arrow-right'></i>",
+      "our_work": "Our Portfolio",
+      "work_intro": "See our artistic touches in past projects",
+      "all": "All",
+      "apartments": "Apartments",
+      "villas": "Villas",
+      "shops": "Shops",
+      "before_after": "Before / After",
+      "clients_opinions": "Client Reviews",
+      "ready_to_transform": "Ready to transform your space into a masterpiece",
+      "consult_free": "Don't hesitate to request your free consultation today",
+      "request_quote": "Request a Quote",
+      "fill_form": "Fill the form below and we'll contact you shortly",
+      "full_name": "Full Name",
+      "phone": "Phone Number",
+      "place_type": "Place Type",
+      "area_size": "Approximate Area (m²)",
+      "service_type": "Required Service",
+      "notes": "Additional Notes",
+      "upload_images": "Attach Images (Optional)",
+      "send_request": "Send Request",
+      "company_name": "ABM Painting & Finishing Est.",
+      "footer-about": "Your trusted partner for modern painting and finishing works in Dubai. Turning vision into reality with the highest quality standards.",
+      "quick_links": "Quick Links",
+      "contact": "Contact Us",
+      "address": "Dubai, United Arab Emirates",
+      "work_hours": "Sat - Thu: 8am - 10pm",
+      "rights_reserved": "© 2026 All Rights Reserved — ABM Painting & Finishing Est. Dubai, UAE",
+      "video-gallery-title": "Real Work Videos",
+      "video-gallery-desc": "Watch our execution steps and quality standards in our projects"
+    }
+  },
+  "portfolio": [
+    {
+      "id": 1,
+      "category": "residential",
+      "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      "title_ar": "غرفة معيشة مودرن",
+      "title_en": "Modern Living Room"
+    },
+    {
+      "id": 2,
+      "category": "villas",
+      "image": "imeg/fl-1.jpeg",
+      "title_ar": "واجهة فيلا كلاسيك",
+      "title_en": "Classic Villa Facade"
+    },
+    {
+      "id": 3,
+      "category": "commercial",
+      "image": "imeg/fl-2.jpeg",
+      "title_ar": "تشطيب فيلا",
+      "title_en": "Villa Finishing"
+    },
+    {
+      "id": 4,
+      "category": "residential",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      "title_ar": "غرفة نوم رئيسية",
+      "title_en": "Master Bedroom"
+    },
+    {
+      "id": 5,
+      "category": "before-after",
+      "type": "slider",
+      "before": "https://images.unsplash.com/photo-1503174971373-b1f69850bded?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      "after": "https://images.unsplash.com/photo-1484154218962-a1c002085d2f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": 6,
+      "category": "villas",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      "title_ar": "مجلس خارجي",
+      "title_en": "Outdoor Majlis"
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "image": "imeg/imeg2.jpeg",
+      "name_en": "Painting Technician"
+    },
+    {
+      "id": 2,
+      "image": "imeg/imeg3.jpeg",
+      "name_en": "Decoration Technician"
+    },
+    {
+      "id": 3,
+      "image": "imeg/imeg4.jpeg",
+      "name_en": "Painter"
+    },
+    {
+      "id": 4,
+      "image": "imeg/imeg5.jpeg",
+      "name_en": "Worker"
+    },
+    {
+      "id": 5,
+      "image": "imeg/imeg11.jpeg",
+      "name_en": "Worker"
+    },
+    {
+      "id": 6,
+      "image": "imeg/imeg12.jpeg",
+      "name_en": "Worker"
+    },
+    {
+      "id": 7,
+      "image": "imeg/imeg.jfif",
+      "name_en": "Worker"
+    },
+    {
+      "id": 8,
+      "image": "imeg/work2.jpeg",
+      "name_en": "Worker"
+    }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "url": "video_1.mp4",
+      "thumb": "imeg/woork1.png",
+      "title_ar": "لمسات تشطيب نهائية",
+      "title_en": "Final Finishing Touches",
+      "desc_ar": "دقة في تنفيذ الدهانات الداخلية",
+      "desc_en": "Precision in interior painting execution"
+    },
+    {
+      "id": 2,
+      "url": "video_2.mp4",
+      "thumb": "imeg/woork2.png",
+      "title_ar": "عمليات التحضير والمعالجة",
+      "title_en": "Preparation & Treatment",
+      "desc_ar": "تجهيز الحوائط بأعلى معايير الجودة",
+      "desc_en": "Preparing walls with highest quality standards"
+    },
+    {
+      "id": 3,
+      "url": "video_3.mp4",
+      "thumb": "imeg/work1.jpeg",
+      "title_ar": "تنفيذ أعمال الدهانات الخارجية",
+      "title_en": "Exterior Painting in Progress",
+      "desc_ar": "استخدام خامات مقاومة للظروف الجوية",
+      "desc_en": "Using weather-resistant materials"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "stars": 5,
+      "text_ar": "تعامل راقي جداً واحترافية في العمل. النتيجة كانت أفضل مما توقعت. شكراً للمهندس أحمد وفريقه.",
+      "text_en": "Very professional and upscale treatment. The result was better than expected. Thanks to Engineer Ahmed and his team.",
+      "client_ar": "أبو محمد - دبي",
+      "client_en": "Abu Mohammed - Riyadh"
+    },
+    {
+      "id": 2,
+      "stars": 5,
+      "text_ar": "سرعة في الإنجاز ونظافة بعد العمل. أنصح بالتعامل معهم وبشدة.",
+      "text_en": "Speed of completion and cleanliness after work. I highly recommend dealing with them.",
+      "client_ar": "أبو خالد - دبي",
+      "client_en": "Abu Khalid - Jeddah"
+    },
+    {
+      "id": 3,
+      "stars": 5,
+      "text_ar": "الأسعار مناسبة جداً مقارنة بالجودة المقدمة. شكراً لكم.",
+      "text_en": "Prices are very suitable compared to the quality provided. Thank you.",
+      "client_ar": "أم  - دبي",
+      "client_en": "Umm Faisal - Dammam"
+    }
+  ],
+  "contact": {
+    "phone": "+971 55 385 2483",
+    "whatsapp": "+971 55 385 2483",
+    "address_ar": "دبي، الإمارات العربية المتحدة",
+    "address_en": "Dubai, United Arab Emirates",
+    "hours_ar": "السبت - الخميس: 8ص - 10م",
+    "hours_en": "Sat - Thu: 8am - 10pm"
+  }
+}

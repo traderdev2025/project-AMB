@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="company_name">مؤسسة ABM للدهانات والتشطيبات - دبي</title>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- رساله الترحيبيه -->
+
+
+
+    <!-- Welcome Screen / Preloader -->
+    <div id="welcome-overlay">
+        <div class="welcome-content">
+            <!-- دائرة الصورة مع تأثير النبض -->
+            <div class="owner-avatar-container">
+                <div class="pulse-ring"></div>
+                <!-- تأكد من وضع اسم الصورة الصحيحة هنا -->
+                <img src="imeg/imeg manger.jpeg" alt="عبد الله بركة" class="owner-avatar">
+            </div>
+
+            <!-- النصوص -->
+            <div class="text-container">
+                <h1 class="welcome-title">مجموعه عبدالله بركه للخدمات الفنيه <span class="gold-text">AMB</span></h1>
+                <h2 class="welcome-subtitle">بإدارة: عبد الله بركة</h2>
+                <div class="loading-bar">
+                    <div class="bar-fill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fas fa-paint-roller"></i></span>
+                <span class="logo-text">مؤسسة <span>ABM</span></span>
+                <img class="logo-img" src="imeg/logo.png" alt="logo">
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="active" data-i18n="nav-home">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="nav-about">من نحن</a></li>
+                    <li><a href="#services" data-i18n="nav-services">خدماتنا</a></li>
+                    <li><a href="#portfolio" data-i18n="nav-portfolio">أعمالنا</a></li>
+                    <li><a href="#testimonials" data-i18n="nav-testimonials">آراء العملاء</a></li>
+                    <li><a href="#contact" data-i18n="nav-contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="lang-toggle" class="btn btn-outline" style="padding: 8px 15px; font-size: 0.9rem;">
+                    <i class="fas fa-globe"></i> English
+                </button>
+                <a href="#quote" class="btn btn-primary" data-i18n="get_quote">اطلب عرض سعر</a>
+                <button class="mobile-toggle" id="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content" data-reveal="right">
+                <h1 class="hero-title" data-i18n="hero_title">نحوّل مساحتك لتحفة فنية <br> بأحدث تقنيات الدهانات
+                    والتشطيبات</h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">دقة في التنفيذ، جودة في المواد، ولمسة فنية تجعل منزلك
+                    ينبض بالحياة.</p>
+                <div class="hero-buttons">
+                    <a href="#quote" class="btn btn-primary" data-i18n="request_preview">اطلب معاينة مجانية</a>
+                    <a href="https://wa.me/971553852483" class="btn btn-outline" target="_blank"
+                        data-i18n="whatsapp_contact">
+                        <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-reveal="left">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <img src="imeg/imeg manger.jpeg" alt="صورة رئيسية">
+                    </div>
+                </div>
+                <div class="owner-card floating-animation">
+                    <div class="owner-image">
+                        <img src="imeg/imeg manger.jpeg" alt="صاحب المؤسسة">
+                    </div>
+                    <div class="owner-info">
+                        <h4>م / عبد الله بركة </h4>
+                        <p>مؤسس ومدير عام</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- About Us -->
+    <section id="about" class="section-padding">
+        <div class="container about-container">
+            <div class="about-image" data-reveal="right">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="عن المؤسسة">
+                    <div class="experience-badge">
+                        <span class="number">15+</span>
+                        <span class="text">سنة من الخبرة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text" data-reveal="left">
+                <h2 class="section-title" data-i18n="about_us">من نحن</h2>
+                <h3 class="highlight-text" data-i18n="about_title">نحن نصنع الجمال في كل زاوية</h3>
+                <p data-i18n="about_desc">مؤسسة رائدة في مجال الدهانات والتشطيبات والديكورات الداخلية والخارجية. نتميز
+                    بفريق عمل محترف يستخدم
+                    أحدث التقنيات وأجود الخامات لضمان نتائج مبهرة تدوم طويلاً.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check-circle"></i> دقة متناهية في المواعيد والتسليم</li>
+                    <li><i class="fas fa-check-circle"></i> استخدام أفضل أنواع الدهانات العالمية</li>
+                    <li><i class="fas fa-check-circle"></i> فريق فني مدرب على أعلى مستوى</li>
+                    <li><i class="fas fa-check-circle"></i> ضمان شامل على جميع أعمالنا</li>
+                </ul>
+                <a href="#services" class="btn btn-secondary" data-i18n="services">تعرف على خدماتنا</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Engineering Documentation Section -->
+    <section id="engineering-docs" class="section-padding" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <h2 class="section-title">الاعتمادات الفنية وتوثيق المشاريع</h2>
+                <p class="section-subtitle">توثيق رسمي لاعتماد الجودة من كبرى المكاتب الاستشارية (LACASA) والمطورين
+                    (QUBE)</p>
+            </div>
+
+            <div class="docs-grid">
+
+                <!-- Card 1: Material Approval -->
+                <div class="doc-card" data-reveal="bottom">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_material.jpg" alt="اعتماد مواد الدهانات - Kaizen Paint" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge approved"><i class="fas fa-check-circle"></i> معتمد (Approved)</span>
+                        </div>
+                        <h4>اعتماد مواد الدهانات (Material Submittal)</h4>
+                        <p>اعتماد نظام دهانات Anti-Carbonation من شركة Kaizen Paint لمشروع Arisha Terraces.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Method Statement -->
+                <div class="doc-card" data-reveal="bottom" data-delay="100">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_method.jpg" alt="خطة تنفيذ العمل - Method Statement" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge technical"><i class="fas fa-file-alt"></i> وثيقة فنية</span>
+                        </div>
+                        <h4>خطة تنفيذ العمل (Method Statement)</h4>
+                        <p>إجراءات العمل المعتمدة لأعمال الدهانات ومواقف السيارات وفقاً للمواصفات العالمية.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Site Inspection -->
+                <div class="doc-card" data-reveal="bottom" data-delay="200">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_mockup.jpg" alt="طلب استلام عينات - Inspection Request" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge inspected"><i class="fas fa-clipboard-check"></i> تم الاستلام</span>
+                        </div>
+                        <h4>استلام العينات (Mockup Inspection)</h4>
+                        <p>موافقة الاستشاري LACASA على عينات الدهان واللون (RAL 9011) في الموقع.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Spray Plaster -->
+                <div class="doc-card" data-reveal="bottom" data-delay="300">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_plaster.jpg" alt="اعتماد أعمال اللياسة - Spray Plaster" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge approved"><i class="fas fa-check-circle"></i> معتمد</span>
+                        </div>
+                        <h4>استلام أعمال Spray Plaster</h4>
+                        <p>اعتماد جودة تحضير الأسطح واللياسة الميكانيكية في مناطق البدروم.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Engineering Plan -->
+                <div class="doc-card" data-reveal="bottom" data-delay="400">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_plan_2.jpg" alt="المخطط التنفيذي وتحديد المناطق" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge plan"><i class="fas fa-drafting-compass"></i> مخطط هندسي</span>
+                        </div>
+                        <h4>نطاق العمل (Work Zoning)</h4>
+                        <p>تحديد دقيق لمناطق العمل المعتمدة على المخططات الهندسية للمشروع.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6: General Arrangement -->
+                <div class="doc-card" data-reveal="bottom" data-delay="500">
+                    <div class="doc-img-wrapper">
+                        <img src="imeg/doc_plan_1.jpg" alt="المسقط الأفقي العام" loading="lazy">
+                        <div class="zoom-icon"><i class="fas fa-search-plus"></i></div>
+                    </div>
+                    <div class="doc-details">
+                        <div class="doc-badges">
+                            <span class="badge plan"><i class="fas fa-map"></i> مخطط عام</span>
+                        </div>
+                        <h4>المسقط الأفقي (General Arrangement)</h4>
+                        <p>التزام تام بالمخططات المعمارية المعتمدة لتوزيع أعمال التشطيبات.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Container (نظام تكبير الصور) -->
+    <!-- ضعه في نهاية الملف قبل </body> -->
+    <div id="doc-lightbox" class="lightbox-overlay">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-img" id="lightbox-image" src="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Clients Logos Strip (Optional: Add logos of LACASA, QUBE if you want) -->
+    <div class="partners-strip">
+        <p>شركاء النجاح:</p>
+        <div class="partners-logos">
+            <span class="partner-name">LACASA Consultants</span>
+            <span class="separator">|</span>
+            <span class="partner-name">QUBE Development</span>
+            <span class="separator">|</span>
+            <span class="partner-name">QBD Construction</span>
+        </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <h2 class="section-title" data-i18n="our_services">خدماتنا</h2>
+                <p data-i18n="services_intro">نقدم حلولاً متكاملة لتجميل منزلك أو مشروعك التجاري</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card" data-reveal="bottom" data-delay="100">
+                    <div class="service-icon"><i class="fas fa-paint-roller"></i></div>
+                    <h3 data-i18n="service_1">دهانات داخلية</h3>
+                    <p data-i18n="service_1_desc">أحدث صيحات الألوان والتقنيات للجدران والأسقف بلمسات عصرية.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card" data-reveal="bottom" data-delay="200">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3 data-i18n="service_2">دهانات خارجية</h3>
+                    <p data-i18n="service_2_desc">دهانات مقاومة للعوامل الجوية تمنح واجهة منزلك مظهراً فخماً.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card" data-reveal="bottom" data-delay="300">
+                    <div class="service-icon"><i class="fas fa-vector-square"></i></div>
+                    <h3 data-i18n="service_3">ديكورات حوائط</h3>
+                    <p data-i18n="service_3_desc">بديل الرخام، بديل الخشب، والفوم ستيل لتصاميم لا مثيل لها.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card" data-reveal="bottom" data-delay="400">
+                    <div class="service-icon"><i class="fas fa-scroll"></i></div>
+                    <h3 data-i18n="service_4">ورق حائط</h3>
+                    <p data-i18n="service_4_desc">تركيب ورق حائط ثلاثي الأبعاد وتصميمات كلاسيكية ومودرن.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="service-card" data-reveal="bottom" data-delay="500">
+                    <div class="service-icon"><i class="fas fa-door-open"></i></div>
+                    <h3 data-i18n="service_5">دهانات أخشاب</h3>
+                    <p data-i18n="service_5_desc">تجديد الأبواب والأثاث بدهانات الايبوكسي والاستر.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+                <!-- Service Card 6 -->
+                <div class="service-card" data-reveal="bottom" data-delay="600">
+                    <div class="service-icon"><i class="fas fa-tools"></i></div>
+                    <h3 data-i18n="service_6">ترميم وصيانة</h3>
+                    <p data-i18n="service_6_desc">معالجة الشروخ والرطوبة وتجديد الدهانات القديمة بالكامل.</p>
+                    <a href="#quote" class="service-link" data-i18n="order_service">اطلب الخدمة <i
+                            class="fas fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supervisors / Admin Team -->
+    <section id="supervisors" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <h2 class="section-title">فريق الإدارة</h2>
+                <p>قيادة متميزة تضمن لك الجودة والاحترافية</p>
+            </div>
+            <div class="supervisors-grid">
+                <!-- Supervisor 1 -->
+                <div class="supervisor-card glass-card">
+                    <div class="supervisor-img-container">
+                        <img src="imeg/imeg 7.jpeg" alt="المشرف العام">
+                    </div>
+                    <div class="supervisor-info">
+                        <h3>المشرف العام</h3>
+                        <p></p>
+                    </div>
+                </div>
+                <!-- Supervisor 2 -->
+                <div class="supervisor-card glass-card">
+                    <div class="supervisor-img-container">
+                        <img src="imeg/imeg13.jpeg" alt="مدير المشاريع">
+                    </div>
+                    <div class="supervisor-info">
+                        <h3>المشرف العام </h3>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="section-padding">
+        <div class="container">
+            <div class="features-wrapper">
+                <div class="feature-item" data-reveal="bottom">
+                    <div class="feature-icon"><i class="fas fa-award"></i></div>
+                    <h4>جودة عالية</h4>
+                    <p>أفضل خامات الدهانات</p>
+                </div>
+                <div class="feature-item" data-reveal="bottom" data-delay="100">
+                    <div class="feature-icon"><i class="fas fa-users-cog"></i></div>
+                    <h4>فريق متخصص</h4>
+                    <p>فنيون ذوو خبرة</p>
+                </div>
+                <div class="feature-item" data-reveal="bottom" data-delay="200">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <h4>التزام بالمواعيد</h4>
+                    <p>تسليم في الوقت المحدد</p>
+                </div>
+                <div class="feature-item" data-reveal="bottom" data-delay="300">
+                    <div class="feature-icon"><i class="fas fa-broom"></i></div>
+                    <h4>نظافة العمل</h4>
+                    <p>نُسلم المكان نظيفاً</p>
+                </div>
+                <div class="feature-item" data-reveal="bottom" data-delay="400">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4>ضمان حقيقي</h4>
+                    <p>على جودة التنفيذ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team/Workforce Gallery -->
+    <section id="team" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <h2 class="section-title">فريق العمل</h2>
+                <p>نخبة من أمهر الفنيين والصنايعية لضمان أعلى مستويات الجودة</p>
+            </div>
+            <div class="team-grid">
+                <!-- Dynamically rendered from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <div class="section-header text-center" data-reveal="bottom">
+                    <h2 class="section-title" data-i18n="our_work">معرض أعمالنا</h2>
+                    <p data-i18n="work_intro">شاهد لمساتنا الفنية في مشاريع سابقة</p>
+                </div>
+            </div>
+
+            <div class="portfolio-controls text-center" data-reveal="bottom">
+                <button class="filter-btn active" data-filter="all" data-i18n="all">الكل</button>
+                <button class="filter-btn" data-filter="residential" data-i18n="apartments">شقق</button>
+                <button class="filter-btn" data-filter="villas" data-i18n="villas">فيلات</button>
+                <button class="filter-btn" data-filter="commercial" data-i18n="shops">محلات</button>
+                <button class="filter-btn" data-filter="before-after" data-i18n="before_after">قبل / بعد</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Dynamically rendered from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Videos Gallery -->
+    <section id="project-videos" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-reveal="bottom">
+                <h2 class="section-title" data-i18n="video-gallery-title">فيديوهات من واقع العمل</h2>
+                <p data-i18n="video-gallery-desc">شاهد خطوات التنفيذ والجودة التي نلتزم بها في مشاريعنا</p>
+            </div>
+            <div class="video-gallery-grid">
+                <!-- Dynamically rendered from data.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section-padding">
+        <div class="container text-center">
+            <h2 class="section-title" data-i18n="clients_opinions">آراء عملائنا</h2>
+            <div class="testimonials-slider">
+                <!-- Dynamically rendered from data.json -->
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container text-center">
+            <h2 data-i18n="ready_to_transform">جاهزون لتحويل مساحتك إلى عمل فني راقٍ</h2>
+            <p data-i18n="consult_free">لا تتردد في طلب استشارتك المجانية اليوم</p>
+            <a href="#quote" class="btn btn-gold btn-large" data-i18n="request_preview">اطلب معاينة مجانية الآن</a>
+        </div>
+    </section>
+
+    <!-- Quote Form -->
+    <section id="quote" class="section-padding bg-light">
+        <div class="container quote-container">
+            <div class="form-wrapper">
+                <div class="section-header text-center">
+                    <h2 class="section-title" data-i18n="request_quote">طلب عرض سعر</h2>
+                    <p data-i18n="fill_form">املأ النموذج أدناه وسيتم التواصل معك في أقرب وقت</p>
+                </div>
+                <form class="quote-form">
+                    <div class="form-group">
+                        <label data-i18n="full_name">الاسم بالكامل</label>
+                        <input type="text" placeholder="الاسم ثلاثي" required data-i18n="full_name">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="phone">رقم الهاتف</label>
+                        <input type="tel" placeholder="05xxxxxxxx" required data-i18n="phone">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-i18n="place_type">نوع المكان</label>
+                            <select>
+                                <option>شقة سكنية</option>
+                                <option>فيلا</option>
+                                <option>محل تجاري</option>
+                                <option>مكتب</option>
+                                <option>أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="area_size">المساحة التقريبية (م²)</label>
+                            <input type="number" placeholder="مثلاً: 150" data-i18n="area_size">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="service_type">نوع الخدمة المطلوبة</label>
+                        <select>
+                            <option>دهانات داخلية</option>
+                            <option>دهانات خارجية</option>
+                            <option>ورق حائط</option>
+                            <option>ترميم وصيانة</option>
+                            <option>تشطيب كامل</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="notes">ملاحظات إضافية</label>
+                        <textarea rows="4" placeholder="تفاصيل أخرى تود إضافتها..." data-i18n="notes"></textarea>
+                    </div>
+                    <!-- Upload placeholder -->
+                    <div class="form-group file-upload">
+                        <label for="file-upload" class="custom-file-upload">
+                            <i class="fas fa-cloud-upload-alt"></i> <span data-i18n="upload_images">إرفاق صور
+                                (اختياري)</span>
+                        </label>
+                        <input id="file-upload" type="file" multiple>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" data-i18n="send_request">إرسال
+                        الطلب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3 data-i18n="company_name">مؤسسة ABM للدهانات</h3>
+                <p data-i18n="footer-about">شريكك الموثوق لأعمال الدهانات والتشطيبات الحديثة في دبي. نحوّل الرؤية إلى
+                    واقع بأعلى معايير الجودة.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="quick_links">روابط سريعة</h3>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#services">خدماتنا</a></li>
+                    <li><a href="#portfolio">أعمالنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="contact">تواصل معنا</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone-alt"></i> <span dir="ltr">+971 55 385 2483</span></li>
+                    <li><i class="fab fa-whatsapp"></i> <span dir="ltr">+971 55 385 2483</span></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="address">دبي، الإمارات العربية
+                            المتحدة</span></li>
+                    <li><i class="fas fa-clock"></i> <span data-i18n="work_hours">السبت - الخميس: 8ص - 10م</span></li>
+                </ul>
+            </div>
+            <div class="footer-col map-col">
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d462560.6828145023!2d54.89782842187499!3d25.07629965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43496ad9c645%3A0xbde66e5084295162!2z2afYqNim!5e0!3m2!1sar!2sae!4v1708600000000!5m2!1sar!2sae"
+                        width="100%" height="200" style="border:0; border-radius: 12px;" allowfullscreen=""
+                        loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p data-i18n="rights_reserved">&copy; 2026 جميع الحقوق محفوظة لمؤسسة ABM للدهانات والتشطيبات.</p>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-wrapper">
+                <iframe id="video-iframe" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ✅ Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ✅ WhatsApp Floating Button -->
+    <a href="https://wa.me/971553852483" class="whatsapp-float" target="_blank" title="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ✅ Mobile Nav Overlay -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+
+    <!-- ✅ Animations & Effects Script -->
+    <script>
+        (function () {
+            // ── Scroll Progress Bar ──────────────────────────────
+            const progressBar = document.getElementById('scrollProgress');
+            window.addEventListener('scroll', () => {
+                const scrollTop = document.documentElement.scrollTop;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const progress = (scrollTop / docHeight) * 100;
+                if (progressBar) progressBar.style.width = progress + '%';
+            }, { passive: true });
+
+            // ── Scroll Reveal Animation ──────────────────────────
+            const revealElements = document.querySelectorAll('[data-reveal]');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // ── Mobile Nav with Overlay ──────────────────────────
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const navMenu = document.getElementById('nav-menu');
+            const navOverlay = document.getElementById('navOverlay');
+
+            function openNav() {
+                navMenu.classList.add('open');
+                navOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                mobileToggle.innerHTML = '<i class="fas fa-times"></i>';
+            }
+
+            function closeNav() {
+                navMenu.classList.remove('open');
+                navOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+                mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+
+            if (mobileToggle) {
+                mobileToggle.addEventListener('click', () => {
+                    navMenu.classList.contains('open') ? closeNav() : openNav();
+                });
+            }
+
+            if (navOverlay) {
+                navOverlay.addEventListener('click', closeNav);
+            }
+
+            // Close nav on link click
+            navMenu && navMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', closeNav);
+            });
+
+            // ── Header Color on Scroll ───────────────────────────
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                header && header.classList.toggle('scrolled', window.scrollY > 50);
+            }, { passive: true });
+
+        })();
+    </script>
+</body>
+
+</html>
